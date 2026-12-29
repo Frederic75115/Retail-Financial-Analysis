@@ -4,7 +4,7 @@ An interactive Power BI report analyzing retail sales, profitability, and region
 
 ## Dashboard Preview
 
-![Retail Financial Performance Dashboard](Dashboard_Preview.png.jpeg)
+![Retail Financial Performance Dashboard](Dashboard_Preview.jpeg)
 
 ## Project Objective
 
