@@ -12,7 +12,7 @@ Analyze retail transactions to identify revenue trends, compare product profitab
 
 ## Dataset
 
-The project uses a synthetic retail sales dataset containing 603 original records and 600 unique transactions after cleaning. It includes transaction dates, regions, products, categories, sales channels, quantities, unit prices, unit costs, and discount rates.
+The project uses a retail sales dataset containing 603 original records and 600 unique transactions after cleaning. It includes transaction dates, regions, products, categories, sales channels, quantities, unit prices, unit costs, and discount rates.
 
 ## Tools and Skills
 
@@ -66,9 +66,9 @@ Total Units Sold = SUM(Sales[Units_Sold])
 ## Repository Contents
 
 - Power BI report (.pbix): Completed interactive report and data model
-- `Retail_Financial_Sales.csv`: Original synthetic sales dataset
+- `Retail_Financial_Sales.csv`: Original sales dataset
 - `Retail_Financial_Layout_Theme.json`: Custom Power BI report theme
-- `Dashboard_Preview.png`: Screenshot of the completed dashboard
+- `Dashboard_Preview.jpeg`: Screenshot of the completed dashboard
 
 ## How to Use
 
